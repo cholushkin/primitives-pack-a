@@ -15,6 +15,6 @@ MonoBehaviour:
   Name: PrimitivesPackA
   Version: 1.0.0a
   Icon: {fileID: 21300000, guid: 8e40de12dd4e4d24db2282d13c09ad9b, type: 3}
-  Description: 'Description '
+  Description: Reusable 2D primitive textures for prototyping and UI.
   Tags:
   - art
